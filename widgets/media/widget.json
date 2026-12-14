@@ -1,0 +1,12 @@
+{
+  "id": "media",
+  "name": "Spotify / Musik",
+  "version": "1.0.0",
+  "kind": "native",
+  "nativeKey": "media",
+  "official": true,
+  "author": "Pikaswelt",
+  "description": "Zeigt den aktuell laufenden Song mit Cover, Künstler, Fortschrittsleiste, Spul-Funktion und optionalem Lautstärke-Regler direkt auf dem Desktop.",
+  "glyph": "\uE8D6",
+  "tags": ["musik", "spotify", "media", "offiziell"]
+}

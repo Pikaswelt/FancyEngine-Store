@@ -1,0 +1,15 @@
+{
+  "id": "quick-notes",
+  "name": "Desktop-Notizen",
+  "version": "1.0.0",
+  "kind": "web",
+  "entry": "index.html",
+  "width": 296,
+  "height": 236,
+  "interactive": true,
+  "official": true,
+  "author": "Pikaswelt",
+  "description": "Leichtgewichtiger Notizzettel direkt auf dem Desktop – speichert automatisch lokal und passt sich deiner Akzentfarbe an.",
+  "glyph": "\uE70B",
+  "tags": ["notizen", "todo", "produktivität", "community"]
+}

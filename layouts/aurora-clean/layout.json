@@ -1,0 +1,34 @@
+{
+  "id": "aurora-clean",
+  "name": "Aurora Minimal",
+  "version": "1.0.0",
+  "official": true,
+  "author": "Pikaswelt",
+  "description": "Aufgeräumter Desktop mit Polarlicht-Wallpaper, Uhr, weicher Audio-Welle, System-Monitor und Dock – nutzt ausschließlich Standard-Widgets.",
+  "tags": ["minimal", "aurora", "clean", "wallpaper"],
+  "preview": "wallpaper.png",
+  "wallpaper": {
+    "file": "wallpaper.png"
+  },
+  "requiredWidgets": [],
+  "theme": {
+    "accent": "#00C2A8",
+    "font": "Segoe UI Variable Display",
+    "labelText": "",
+    "titlebarColor": "#101B21",
+    "taskbarHideOnDesktop": true,
+    "clock24h": true,
+    "clockShowSeconds": false,
+    "visualizerStyle": "flow",
+    "visualizerWidth": 360,
+    "widgetBackgroundOpacity": 0.78,
+    "dockShowStart": true,
+    "dockShowTools": true
+  },
+  "widgets": {
+    "clock":      { "enabled": true, "scale": 1.05, "opacity": 1.0 },
+    "system":     { "enabled": true, "xPercent": 0.02, "yPercent": 0.04, "scale": 0.95, "opacity": 0.94 },
+    "visualizer": { "enabled": true, "scale": 1.15, "opacity": 0.96 },
+    "dock":       { "enabled": true, "scale": 1.0,  "opacity": 1.0 }
+  }
+}

@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<style>
+  :root {
+    --accent: var(--fe-accent, #38C6F4);
+    --font: var(--fe-font, "Segoe UI"), system-ui, sans-serif;
+    --text: var(--fe-text, #F4F5FA);
+    --bg: var(--fe-bg, rgba(20, 22, 32, 0.78));
+  }
+  * { box-sizing: border-box; user-select: none; margin: 0; padding: 0; }
+  html, body {
+    width: 100%; height: 100%; overflow: hidden;
+    background: transparent; font-family: var(--font); color: var(--text);
+  }
+  .card {
+    width: 100%; height: 100%; padding: 14px 16px;
+    border-radius: 16px;
+    background: var(--bg);
+    border: 1px solid rgba(255, 255, 255, 0.14);
+    display: flex; flex-direction: column; justify-content: space-between;
+  }
+  .top { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+  .modes { display: flex; gap: 4px; }
+  .mode {
+    border: 0; background: rgba(255,255,255,0.08); color: var(--text); opacity: 0.72;
+    font: 600 10.5px var(--font); padding: 4px 8px; border-radius: 8px; cursor: pointer;
+    transition: background .15s, opacity .15s;
+  }
+  .mode.active { background: var(--accent); color: #0B0D14; opacity: 1; }
+  .rounds { font-size: 11px; opacity: 0.72; font-weight: 600; }
+  .timer {
+    font-size: 42px; font-weight: 300; letter-spacing: 1px; line-height: 1;
+    font-variant-numeric: tabular-nums; text-align: center; margin: 4px 0;
+  }
+  .bar { height: 4px; border-radius: 99px; background: rgba(255,255,255,0.12); overflow: hidden; }
+  .fill { height: 100%; width: 100%; background: var(--accent); transition: width .35s linear; }
+  .actions { display: flex; gap: 8px; margin-top: 8px; }
+  .btn {
+    flex: 1; border: 0; border-radius: 10px; padding: 7px 10px; cursor: pointer;
+    font: 600 12px var(--font); color: var(--text); background: rgba(255,255,255,0.10);
+  }
+  .btn:hover { background: rgba(255,255,255,0.18); }
+  .btn.primary { background: var(--accent); color: #0B0D14; }
+  .btn.primary:hover { filter: brightness(1.08); }
+</style>
+</head>
+<body>
+<div class="card">
+  <div class="top">
+    <div class="modes">
+      <button class="mode active" data-min="25" data-key="focus">Fokus</button>
+      <button class="mode" data-min="5" data-key="short">Pause</button>
+      <button class="mode" data-min="15" data-key="long">Lang</button>
+    </div>
+    <span class="rounds" id="rounds">0 Runden</span>
+  </div>
+  <div class="timer" id="display">25:00</div>
+  <div class="bar"><div class="fill" id="fill"></div></div>
+  <div class="actions">
+    <button class="btn primary" id="toggle">Start</button>
+    <button class="btn" id="reset">Reset</button>
+  </div>
+</div>
+<script>
+  const display = document.getElementById('display');
+  const fill = document.getElementById('fill');
+  const toggleBtn = document.getElementById('toggle');
+  const resetBtn = document.getElementById('reset');
+  const roundsEl = document.getElementById('rounds');
+  const modeBtns = [...document.querySelectorAll('.mode')];
+
+  let modeKey = 'focus';
+  let totalSec = 25 * 60;
+  let leftSec = totalSec;
+  let running = false;
+  let timerId = null;
+  let rounds = Number(localStorage.getItem('fe_pomodoro_rounds') || 0);
+
+  function render() {
+    const m = String(Math.floor(leftSec / 60)).padStart(2, '0');
+    const s = String(leftSec % 60).padStart(2, '0');
+    display.textContent = `${m}:${s}`;
+    fill.style.width = `${Math.max(0, (leftSec / totalSec) * 100)}%`;
+    toggleBtn.textContent = running ? 'Pause' : (leftSec < totalSec ? 'Weiter' : 'Start');
+    roundsEl.textContent = rounds === 1 ? '1 Runde' : `${rounds} Runden`;
+  }
+
+  function stop() {
+    running = false;
+    if (timerId) { clearInterval(timerId); timerId = null; }
+    render();
+  }
+
+  function tick() {
+    if (leftSec > 0) { leftSec--; render(); return; }
+    stop();
+    if (modeKey === 'focus') {
+      rounds++;
+      localStorage.setItem('fe_pomodoro_rounds', String(rounds));
+    }
+    render();
+  }
+
+  toggleBtn.addEventListener('click', () => {
+    if (running) { stop(); return; }
+    if (leftSec <= 0) leftSec = totalSec;
+    running = true;
+    timerId = setInterval(tick, 1000);
+    render();
+  });
+
+  resetBtn.addEventListener('click', () => { stop(); leftSec = totalSec; render(); });
+
+  modeBtns.forEach(btn => btn.addEventListener('click', () => {
+    stop();
+    modeBtns.forEach(b => b.classList.remove('active'));
+    btn.classList.add('active');
+    modeKey = btn.dataset.key;
+    totalSec = Number(btn.dataset.min) * 60;
+    leftSec = totalSec;
+    render();
+  }));
+
+  render();
+</script>
+</body>
+</html>

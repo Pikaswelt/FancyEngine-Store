@@ -1,0 +1,283 @@
+{
+  "schemaVersion": 1,
+  "updated": "2026-12-14T10:36:21.484Z",
+  "repo": "Pikaswelt/FancyEngine-Store",
+  "widgets": [
+    {
+      "id": "quick-notes",
+      "name": "Desktop-Notizen",
+      "version": "1.0.0",
+      "kind": "web",
+      "nativeKey": null,
+      "entry": "index.html",
+      "width": 296,
+      "height": 236,
+      "interactive": true,
+      "official": true,
+      "author": "Pikaswelt",
+      "description": "Leichtgewichtiger Notizzettel direkt auf dem Desktop – speichert automatisch lokal und passt sich deiner Akzentfarbe an.",
+      "glyph": "",
+      "tags": [
+        "notizen",
+        "todo",
+        "produktivität",
+        "community"
+      ],
+      "preview": null,
+      "manifest": "widgets/quick-notes/widget.json",
+      "files": [
+        {
+          "path": "widgets/quick-notes/index.html",
+          "relative": "index.html",
+          "size": 2527,
+          "sha256": "c8b2a1429c53169c541539e6290bf399978f53a51e7f7a704b21249bc7b041f4"
+        },
+        {
+          "path": "widgets/quick-notes/widget.json",
+          "relative": "widget.json",
+          "size": 446,
+          "sha256": "56841fff9afda34bc8188bbe33890d99115fe08b85455a2ce604af15c215fcdb"
+        }
+      ]
+    },
+    {
+      "id": "discord",
+      "name": "Discord (Calls & Chats)",
+      "version": "1.0.0",
+      "kind": "native",
+      "nativeKey": "discord",
+      "entry": null,
+      "width": 300,
+      "height": 180,
+      "interactive": true,
+      "official": true,
+      "author": "Pikaswelt",
+      "description": "Interaktives Discord-Desktop-Widget mit dauerhaftem Login, Schnell-Call-Favoriten, Kompakt-Modus und Immer-im-Vordergrund-Pin.",
+      "glyph": "",
+      "tags": [
+        "discord",
+        "chat",
+        "voice",
+        "gaming",
+        "offiziell"
+      ],
+      "preview": null,
+      "manifest": "widgets/discord/widget.json",
+      "files": [
+        {
+          "path": "widgets/discord/widget.json",
+          "relative": "widget.json",
+          "size": 403,
+          "sha256": "75303ca3606485ad0999861c08fa22da55d25e51d1930e35e9fcc43dee7b135c"
+        }
+      ]
+    },
+    {
+      "id": "pomodoro",
+      "name": "Pomodoro-Fokus-Timer",
+      "version": "1.0.0",
+      "kind": "web",
+      "nativeKey": null,
+      "entry": "index.html",
+      "width": 292,
+      "height": 176,
+      "interactive": true,
+      "official": true,
+      "author": "Pikaswelt",
+      "description": "Minimalistischer Fokus-Timer (25 / 5 / 15 Min.) direkt auf dem Desktop mit Runden-Zähler und sanftem Glas-Design.",
+      "glyph": "",
+      "tags": [
+        "fokus",
+        "produktivität",
+        "timer",
+        "pomodoro",
+        "community"
+      ],
+      "preview": null,
+      "manifest": "widgets/pomodoro/widget.json",
+      "files": [
+        {
+          "path": "widgets/pomodoro/index.html",
+          "relative": "index.html",
+          "size": 4550,
+          "sha256": "8fa381135c0b3bd74825c71a8b26245be05df9f0fc314f4f573aa001774f79f3"
+        },
+        {
+          "path": "widgets/pomodoro/widget.json",
+          "relative": "widget.json",
+          "size": 451,
+          "sha256": "1d829babb28ad0862c6eb33e90d9465256d65c8440e04d81f0450b4c4956ddf7"
+        }
+      ]
+    },
+    {
+      "id": "countdown",
+      "name": "Release-Countdown",
+      "version": "1.0.0",
+      "kind": "native",
+      "nativeKey": "countdown",
+      "entry": null,
+      "width": 300,
+      "height": 180,
+      "interactive": true,
+      "official": true,
+      "author": "Pikaswelt",
+      "description": "Zählt Tage, Stunden, Minuten und Sekunden bis zu einem beliebigen Release-, Event- oder Urlaubs-Datum herunter – mit eigenem Titel und Hintergrundbild.",
+      "glyph": "",
+      "tags": [
+        "countdown",
+        "timer",
+        "event",
+        "offiziell"
+      ],
+      "preview": null,
+      "manifest": "widgets/countdown/widget.json",
+      "files": [
+        {
+          "path": "widgets/countdown/widget.json",
+          "relative": "widget.json",
+          "size": 422,
+          "sha256": "e85f003e9f9f9e22ee4d970dc0c855088fd382d50806d7e5e1969c68da2bde4b"
+        }
+      ]
+    },
+    {
+      "id": "media",
+      "name": "Spotify / Musik",
+      "version": "1.0.0",
+      "kind": "native",
+      "nativeKey": "media",
+      "entry": null,
+      "width": 300,
+      "height": 180,
+      "interactive": true,
+      "official": true,
+      "author": "Pikaswelt",
+      "description": "Zeigt den aktuell laufenden Song mit Cover, Künstler, Fortschrittsleiste, Spul-Funktion und optionalem Lautstärke-Regler direkt auf dem Desktop.",
+      "glyph": "",
+      "tags": [
+        "musik",
+        "spotify",
+        "media",
+        "offiziell"
+      ],
+      "preview": null,
+      "manifest": "widgets/media/widget.json",
+      "files": [
+        {
+          "path": "widgets/media/widget.json",
+          "relative": "widget.json",
+          "size": 402,
+          "sha256": "e88981abfd674646523df4c2ecca132e2b1b11232a33c8ad6397b9d2fac2180e"
+        }
+      ]
+    }
+  ],
+  "layouts": [
+    {
+      "id": "aurora-clean",
+      "name": "Aurora Minimal",
+      "version": "1.0.0",
+      "official": true,
+      "author": "Pikaswelt",
+      "description": "Aufgeräumter Desktop mit Polarlicht-Wallpaper, Uhr, weicher Audio-Welle, System-Monitor und Dock – nutzt ausschließlich Standard-Widgets.",
+      "tags": [
+        "minimal",
+        "aurora",
+        "clean",
+        "wallpaper"
+      ],
+      "preview": "layouts/aurora-clean/wallpaper.png",
+      "requiredWidgets": [],
+      "hasWallpaper": true,
+      "accent": "#00C2A8",
+      "manifest": "layouts/aurora-clean/layout.json",
+      "files": [
+        {
+          "path": "layouts/aurora-clean/layout.json",
+          "relative": "layout.json",
+          "size": 1154,
+          "sha256": "04b88f98b5aebba44eff1b48886283141b65ad04a6208e9c41224f654ac106e9"
+        },
+        {
+          "path": "layouts/aurora-clean/wallpaper.png",
+          "relative": "wallpaper.png",
+          "size": 256270,
+          "sha256": "1155fd5137e8949083d9d7ee28cb37a0fc4d509295d0cf8fd7592166717b51f6"
+        }
+      ]
+    },
+    {
+      "id": "cyber-neon-studio",
+      "name": "Cyber Neon Studio",
+      "version": "1.0.0",
+      "official": true,
+      "author": "Pikaswelt",
+      "description": "Gaming- & Streaming-Setup in Violett/Cyan mit eigenem Neon-Wallpaper, System-Monitor, Zacken-Visualizer, Spotify-Widget und Release-Countdown.",
+      "tags": [
+        "gaming",
+        "neon",
+        "dunkel",
+        "wallpaper"
+      ],
+      "preview": "layouts/cyber-neon-studio/wallpaper.png",
+      "requiredWidgets": [
+        "media",
+        "countdown"
+      ],
+      "hasWallpaper": true,
+      "accent": "#BF5AF2",
+      "manifest": "layouts/cyber-neon-studio/layout.json",
+      "files": [
+        {
+          "path": "layouts/cyber-neon-studio/layout.json",
+          "relative": "layout.json",
+          "size": 1502,
+          "sha256": "a9e77df8024ccabd2b66afb6d50741a12d63666b09b591f248752ee31570d87b"
+        },
+        {
+          "path": "layouts/cyber-neon-studio/wallpaper.png",
+          "relative": "wallpaper.png",
+          "size": 260224,
+          "sha256": "01760a2345fecb4870499ecd10c51b816132bca9a742a801edc0add8207b4415"
+        }
+      ]
+    },
+    {
+      "id": "lofi-focus",
+      "name": "Lo-Fi Fokus & Arbeit",
+      "version": "1.0.0",
+      "official": true,
+      "author": "Pikaswelt",
+      "description": "Warmes Abend-Setup zum konzentrierten Arbeiten mit eigenem Dämmerungs-Wallpaper, Kalender, Pomodoro-Timer und Desktop-Notizen.",
+      "tags": [
+        "fokus",
+        "arbeit",
+        "warm",
+        "wallpaper"
+      ],
+      "preview": "layouts/lofi-focus/wallpaper.png",
+      "requiredWidgets": [
+        "pomodoro",
+        "quick-notes"
+      ],
+      "hasWallpaper": true,
+      "accent": "#FFB020",
+      "manifest": "layouts/lofi-focus/layout.json",
+      "files": [
+        {
+          "path": "layouts/lofi-focus/layout.json",
+          "relative": "layout.json",
+          "size": 1472,
+          "sha256": "e5d2e3fd787e86f1a89a123a35e69d8d315388e63a72f3c09e27aa18a0c3d25d"
+        },
+        {
+          "path": "layouts/lofi-focus/wallpaper.png",
+          "relative": "wallpaper.png",
+          "size": 120112,
+          "sha256": "d6913da2ee4c486d08ffd10e8df2df028634efccb3e7fa8cd7e409e37cef61c0"
+        }
+      ]
+    }
+  ]
+}

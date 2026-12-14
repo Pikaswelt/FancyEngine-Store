@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<style>
+  :root {
+    --accent: var(--fe-accent, #38C6F4);
+    --font: var(--fe-font, "Segoe UI"), system-ui, sans-serif;
+    --text: var(--fe-text, #F4F5FA);
+    --bg: var(--fe-bg, rgba(20, 22, 32, 0.78));
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body {
+    width: 100%; height: 100%; overflow: hidden;
+    background: transparent; font-family: var(--font); color: var(--text);
+  }
+  .card {
+    width: 100%; height: 100%; padding: 13px 15px;
+    border-radius: 16px;
+    background: var(--bg);
+    border: 1px solid rgba(255, 255, 255, 0.14);
+    display: flex; flex-direction: column; gap: 8px;
+  }
+  .head { display: flex; align-items: center; justify-content: space-between; }
+  .title { display: flex; align-items: center; gap: 7px; font-size: 11px; font-weight: 700; letter-spacing: 0.8px; text-transform: uppercase; opacity: 0.85; }
+  .dot { width: 7px; height: 7px; border-radius: 50%; background: var(--accent); }
+  .clear {
+    border: 0; background: transparent; color: var(--text); opacity: 0.55;
+    font: 600 11px var(--font); cursor: pointer; padding: 2px 6px; border-radius: 6px;
+  }
+  .clear:hover { opacity: 1; background: rgba(255,255,255,0.1); }
+  textarea {
+    flex: 1; width: 100%; resize: none; border: 0; outline: 0;
+    background: transparent; color: var(--text);
+    font: 400 13px/1.5 var(--font);
+  }
+  textarea::placeholder { color: var(--text); opacity: 0.42; }
+  .foot { font-size: 10.5px; opacity: 0.5; text-align: right; }
+</style>
+</head>
+<body>
+<div class="card">
+  <div class="head">
+    <div class="title"><span class="dot"></span>Notizen</div>
+    <button class="clear" id="clear" title="Notiz leeren">Leeren</button>
+  </div>
+  <textarea id="note" placeholder="Kurze Notizen, Aufgaben oder Ideen …"></textarea>
+  <div class="foot" id="status">Gespeichert</div>
+</div>
+<script>
+  const KEY = 'fe_quick_notes_v1';
+  const note = document.getElementById('note');
+  const status = document.getElementById('status');
+  note.value = localStorage.getItem(KEY) || '';
+  let t;
+  note.addEventListener('input', () => {
+    status.textContent = 'Tippt …';
+    clearTimeout(t);
+    t = setTimeout(() => {
+      localStorage.setItem(KEY, note.value);
+      status.textContent = 'Gespeichert';
+    }, 250);
+  });
+  document.getElementById('clear').addEventListener('click', () => {
+    note.value = '';
+    localStorage.removeItem(KEY);
+    status.textContent = 'Geleert';
+  });
+</script>
+</body>
+</html>

@@ -1,0 +1,36 @@
+{
+  "id": "lofi-focus",
+  "name": "Lo-Fi Fokus & Arbeit",
+  "version": "1.0.0",
+  "official": true,
+  "author": "Pikaswelt",
+  "description": "Warmes Abend-Setup zum konzentrierten Arbeiten mit eigenem Dämmerungs-Wallpaper, Kalender, Pomodoro-Timer und Desktop-Notizen.",
+  "tags": ["fokus", "arbeit", "warm", "wallpaper"],
+  "preview": "wallpaper.png",
+  "wallpaper": {
+    "file": "wallpaper.png"
+  },
+  "requiredWidgets": ["pomodoro", "quick-notes"],
+  "theme": {
+    "accent": "#FFB020",
+    "font": "Segoe UI Variable Display",
+    "labelText": "FOCUS // DUSK",
+    "titlebarColor": "#1E1920",
+    "taskbarHideOnDesktop": false,
+    "clock24h": true,
+    "clockShowSeconds": false,
+    "visualizerStyle": "flow",
+    "visualizerWidth": 320,
+    "widgetBackgroundOpacity": 0.84,
+    "dockShowStart": true,
+    "dockShowTools": true
+  },
+  "widgets": {
+    "label":             { "enabled": true, "xPercent": 0.02, "yPercent": 0.03, "scale": 0.95, "opacity": 0.92 },
+    "calendar":          { "enabled": true, "xPercent": 0.02, "yPercent": 0.11, "scale": 1.05, "opacity": 0.96 },
+    "store:pomodoro":    { "enabled": true, "xPercent": 0.02, "yPercent": 0.44, "scale": 1.0,  "opacity": 0.96 },
+    "store:quick-notes": { "enabled": true, "xPercent": 0.79, "yPercent": 0.34, "scale": 1.0,  "opacity": 0.96 },
+    "clock":             { "enabled": true, "scale": 1.0,  "opacity": 1.0 },
+    "dock":              { "enabled": true, "scale": 0.96, "opacity": 1.0 }
+  }
+}

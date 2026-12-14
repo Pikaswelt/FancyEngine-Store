@@ -1,0 +1,12 @@
+{
+  "id": "countdown",
+  "name": "Release-Countdown",
+  "version": "1.0.0",
+  "kind": "native",
+  "nativeKey": "countdown",
+  "official": true,
+  "author": "Pikaswelt",
+  "description": "Zählt Tage, Stunden, Minuten und Sekunden bis zu einem beliebigen Release-, Event- oder Urlaubs-Datum herunter – mit eigenem Titel und Hintergrundbild.",
+  "glyph": "\uE916",
+  "tags": ["countdown", "timer", "event", "offiziell"]
+}

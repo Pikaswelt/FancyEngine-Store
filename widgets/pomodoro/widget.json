@@ -1,0 +1,15 @@
+{
+  "id": "pomodoro",
+  "name": "Pomodoro-Fokus-Timer",
+  "version": "1.0.0",
+  "kind": "web",
+  "entry": "index.html",
+  "width": 292,
+  "height": 176,
+  "interactive": true,
+  "official": true,
+  "author": "Pikaswelt",
+  "description": "Minimalistischer Fokus-Timer (25 / 5 / 15 Min.) direkt auf dem Desktop mit Runden-Zähler und sanftem Glas-Design.",
+  "glyph": "\uE916",
+  "tags": ["fokus", "produktivität", "timer", "pomodoro", "community"]
+}

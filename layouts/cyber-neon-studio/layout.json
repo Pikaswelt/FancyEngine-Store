@@ -1,0 +1,37 @@
+{
+  "id": "cyber-neon-studio",
+  "name": "Cyber Neon Studio",
+  "version": "1.0.0",
+  "official": true,
+  "author": "Pikaswelt",
+  "description": "Gaming- & Streaming-Setup in Violett/Cyan mit eigenem Neon-Wallpaper, System-Monitor, Zacken-Visualizer, Spotify-Widget und Release-Countdown.",
+  "tags": ["gaming", "neon", "dunkel", "wallpaper"],
+  "preview": "wallpaper.png",
+  "wallpaper": {
+    "file": "wallpaper.png"
+  },
+  "requiredWidgets": ["media", "countdown"],
+  "theme": {
+    "accent": "#BF5AF2",
+    "font": "Bahnschrift",
+    "labelText": "NEON // STUDIO",
+    "titlebarColor": "#1A1726",
+    "taskbarHideOnDesktop": true,
+    "clock24h": true,
+    "clockShowSeconds": true,
+    "visualizerStyle": "zigzag",
+    "visualizerWidth": 420,
+    "widgetBackgroundOpacity": 0.82,
+    "dockShowStart": true,
+    "dockShowTools": true
+  },
+  "widgets": {
+    "label":      { "enabled": true, "xPercent": 0.02, "yPercent": 0.03, "scale": 1.05, "opacity": 0.96 },
+    "system":     { "enabled": true, "xPercent": 0.02, "yPercent": 0.11, "scale": 1.0,  "opacity": 0.95 },
+    "media":      { "enabled": true, "xPercent": 0.02, "yPercent": 0.74, "scale": 1.0,  "opacity": 0.96 },
+    "clock":      { "enabled": true, "scale": 1.05, "opacity": 1.0 },
+    "countdown":  { "enabled": true, "xPercent": 0.78, "yPercent": 0.74, "scale": 1.0,  "opacity": 0.96 },
+    "visualizer": { "enabled": true, "scale": 1.3,  "opacity": 1.0 },
+    "dock":       { "enabled": true, "scale": 1.0,  "opacity": 1.0 }
+  }
+}

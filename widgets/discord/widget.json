@@ -1,0 +1,12 @@
+{
+  "id": "discord",
+  "name": "Discord (Calls & Chats)",
+  "version": "1.0.0",
+  "kind": "native",
+  "nativeKey": "discord",
+  "official": true,
+  "author": "Pikaswelt",
+  "description": "Interaktives Discord-Desktop-Widget mit dauerhaftem Login, Schnell-Call-Favoriten, Kompakt-Modus und Immer-im-Vordergrund-Pin.",
+  "glyph": "\uE8F2",
+  "tags": ["discord", "chat", "voice", "gaming", "offiziell"]
+}
